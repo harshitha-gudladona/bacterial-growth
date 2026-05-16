@@ -1,0 +1,18 @@
+/*calculating growth rate of bacteria*/
+#include<stdio.h>
+#include<math.h>
+int main()
+{
+    float intial,final;
+    float time,rate;
+    printf("intial population:");
+    scanf("%f",&intial);
+    printf("final population:");
+    scanf("%f",&final);
+    printf("time passed:");
+    scanf("%f",&time);
+    
+    rate=(log(final)-log(intial))/time;
+    printf("the growth rate is %f",rate);
+    return 0;
+}
